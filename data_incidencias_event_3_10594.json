@@ -1,0 +1,29 @@
+[
+    {
+        "id": 3,
+        "hora": "22:32",
+        "titulo": "bajo doble",
+        "area": "Audio",
+        "severidad": "Crítica",
+        "estado": "Pendiente",
+        "notas": "no prende"
+    },
+    {
+        "id": 1,
+        "hora": "19:42",
+        "titulo": "Falla en un cable HDMI de respaldo",
+        "area": "Video",
+        "severidad": "Crítica",
+        "estado": "Pendiente",
+        "notas": "Se cambió a línea principal SDI mientras se reemplaza el cable."
+    },
+    {
+        "id": 2,
+        "hora": "16:15",
+        "titulo": "Interferencia RF en micrófono inalámbrico 3",
+        "area": "Audio",
+        "severidad": "Media",
+        "estado": "Resuelta",
+        "notas": "Se cambió de canal en el receptor Shure ULXD y se eliminó el ruido."
+    }
+]

@@ -1,0 +1,103 @@
+{
+    "en_vivo": true,
+    "video": "OK",
+    "audio": "OK",
+    "energia": "OK",
+    "gpu_temp": 68,
+    "area_activa": "Audio",
+    "sistemas": {
+        "Video": {
+            "ip_info": "IP Red Video: 192.168.10.10 • NDI / Art-Net",
+            "presets": [
+                "Preset 1: Show Principal (Full LED)",
+                "Preset 2: PC Presentador + PIP",
+                "Preset 3: Logo Corporativo / Espera",
+                "Preset 4: Blackout / Contingencia"
+            ],
+            "preset_idx": 0,
+            "ultima_sincronia": "Genlock 60Hz OK • 19:30",
+            "nodos": [
+                {
+                    "id": 1,
+                    "nombre": "Resolume / Cámaras",
+                    "detalle": "HDMI 1 / SDI Main",
+                    "tipo": "fuente"
+                },
+                {
+                    "id": 2,
+                    "nombre": "Procesador NovaStar",
+                    "detalle": "VX1000 • 192.168.10.20",
+                    "tipo": "proceso"
+                },
+                {
+                    "id": 3,
+                    "nombre": "Pantallas LED P3.9",
+                    "detalle": "24 Gabinetes • 100%",
+                    "tipo": "salida"
+                }
+            ]
+        },
+        "Audio": {
+            "ip_info": "IP Dante / Red Audio: 192.168.20.10 • 48kHz",
+            "presets": [
+                "Escena 1: Conferencia / Panel",
+                "Escena 2: Banda en Vivo + Voces",
+                "Escena 3: Música Ambiental / Playback",
+                "Escena 4: Mute General / Pausa"
+            ],
+            "preset_idx": 0,
+            "ultima_sincronia": "WordClock Dante OK • 19:30",
+            "nodos": [
+                {
+                    "id": 1,
+                    "nombre": "Micrófonos / Escenario",
+                    "detalle": "Shure ULXD + Stagebox",
+                    "tipo": "fuente"
+                },
+                {
+                    "id": 2,
+                    "nombre": "Consola Digital FOH",
+                    "detalle": "Behringer X32 • .20.15",
+                    "tipo": "proceso"
+                },
+                {
+                    "id": 3,
+                    "nombre": "Sistema PA y Monitores",
+                    "detalle": "L/R + Sub + 4 Envíos",
+                    "tipo": "salida"
+                }
+            ]
+        },
+        "Iluminación": {
+            "ip_info": "IP Art-Net / sACN: 2.0.0.10 • Universos 1-4",
+            "presets": [
+                "Cue 1: Iluminación General Escenario",
+                "Cue 2: Show Dinámico / Beams",
+                "Cue 3: Luz Sala / Público",
+                "Cue 4: Blackout Total"
+            ],
+            "preset_idx": 0,
+            "ultima_sincronia": "DMX / Art-Net OK • 19:30",
+            "nodos": [
+                {
+                    "id": 1,
+                    "nombre": "Consola / Software DMX",
+                    "detalle": "MA / Chamsys • 2.0.0.10",
+                    "tipo": "fuente"
+                },
+                {
+                    "id": 2,
+                    "nombre": "Nodo Art-Net / Splitter",
+                    "detalle": "4 Universos Ópticos",
+                    "tipo": "proceso"
+                },
+                {
+                    "id": 3,
+                    "nombre": "Luminarias Escenario",
+                    "detalle": "8 Beams + 12 Wash LED",
+                    "tipo": "salida"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "hora": "19:42",
+        "titulo": "Falla en un cable HDMI de respaldo",
+        "area": "Video",
+        "severidad": "Crítica",
+        "estado": "Resuelta",
+        "notas": "Se cambió a línea principal SDI mientras se reemplaza el cable."
+    },
+    {
+        "id": 2,
+        "hora": "16:15",
+        "titulo": "Interferencia RF en micrófono inalámbrico 3",
+        "area": "Audio",
+        "severidad": "Media",
+        "estado": "Resuelta",
+        "notas": "Se cambió de canal en el receptor Shure ULXD y se eliminó el ruido."
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "hora": "19:42",
+        "titulo": "Falla en un cable HDMI de respaldo",
+        "area": "Video",
+        "severidad": "Crítica",
+        "estado": "Pendiente",
+        "notas": "Se cambió a línea principal SDI mientras se reemplaza el cable."
+    }
+]

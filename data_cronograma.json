@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "hora": "08:00",
+        "titulo": "Descargue de camión y marcación de escenario",
+        "area": "Logística",
+        "responsable": "Equipo General",
+        "estado": "Completado"
+    },
+    {
+        "id": 2,
+        "hora": "09:30",
+        "titulo": "Armado de Truss y elevación de motores",
+        "area": "Estructura",
+        "responsable": "Jefe de Rigging",
+        "estado": "Completado"
+    },
+    {
+        "id": 3,
+        "hora": "11:00",
+        "titulo": "Montaje de módulos pantalla LED P3.9 y cableado",
+        "area": "Video",
+        "responsable": "Operador LED / Resolume",
+        "estado": "Completado"
+    },
+    {
+        "id": 4,
+        "hora": "13:30",
+        "titulo": "Colgado de PA, patch de escenario y consolas",
+        "area": "Audio",
+        "responsable": "Ingeniero FOH",
+        "estado": "Completado"
+    },
+    {
+        "id": 5,
+        "hora": "15:30",
+        "titulo": "Direccionamiento DMX y enfoque de luminarias",
+        "area": "Iluminación",
+        "responsable": "Operador Luces",
+        "estado": "Completado"
+    },
+    {
+        "id": 6,
+        "hora": "17:30",
+        "titulo": "Soundcheck general y prueba de señales visuales",
+        "area": "General",
+        "responsable": "Producción Técnica",
+        "estado": "Completado"
+    }
+]

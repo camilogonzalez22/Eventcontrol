@@ -1,0 +1,20 @@
+[
+    {
+        "id": 2,
+        "hora": "22:55",
+        "titulo": "pc dañado",
+        "area": "Video",
+        "severidad": "Crítica",
+        "estado": "Pendiente",
+        "notas": "Reportado por Carlos Rigging (Técnico)."
+    },
+    {
+        "id": 1,
+        "hora": "19:42",
+        "titulo": "Falla en un cable HDMI de respaldo",
+        "area": "Video",
+        "severidad": "Crítica",
+        "estado": "Pendiente",
+        "notas": "Se cambió a línea principal SDI mientras se reemplaza el cable."
+    }
+]

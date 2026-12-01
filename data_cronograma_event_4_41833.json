@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "hora": "08:00",
+        "titulo": "Acceso a recinto y descarga de cases",
+        "area": "Logística",
+        "estado": "Completado",
+        "responsable": "Carlos Rigging"
+    },
+    {
+        "id": 2,
+        "hora": "10:30",
+        "titulo": "Montaje de estructura y motores",
+        "area": "Estructura",
+        "estado": "En Curso",
+        "responsable": "Carlos Rigging"
+    },
+    {
+        "id": 3,
+        "hora": "13:00",
+        "titulo": "Colgar pantallas LED P3.9",
+        "area": "Video",
+        "estado": "Pendiente",
+        "responsable": "Camilo (Ingeniero)"
+    },
+    {
+        "id": 4,
+        "hora": "15:00",
+        "titulo": "Cercado de audio FOH y PA",
+        "area": "Audio",
+        "estado": "Pendiente",
+        "responsable": "Andrés Audio"
+    },
+    {
+        "id": 5,
+        "hora": "17:00",
+        "titulo": "Pruebas de luces y DMX",
+        "area": "Iluminación",
+        "estado": "Pendiente",
+        "responsable": "Felipe Luces"
+    }
+]

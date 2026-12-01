@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nombre": "Gabinetes LED P3.9 (Outdoor)",
+        "categoria": "Video",
+        "cantidad": 24,
+        "estado": "Verificado"
+    },
+    {
+        "id": 2,
+        "nombre": "Procesador NovaStar VX1000",
+        "categoria": "Video",
+        "cantidad": 2,
+        "estado": "En Bodega"
+    },
+    {
+        "id": 3,
+        "nombre": "Consola Digital Behringer X32",
+        "categoria": "Audio",
+        "cantidad": 1,
+        "estado": "En Tránsito"
+    },
+    {
+        "id": 4,
+        "nombre": "Micrófonos Inalámbricos Shure ULXD",
+        "categoria": "Audio",
+        "cantidad": 6,
+        "estado": "En Tránsito"
+    },
+    {
+        "id": 5,
+        "nombre": "Cabezas Móviles Beam 230W",
+        "categoria": "Iluminación",
+        "cantidad": 8,
+        "estado": "Verificado"
+    },
+    {
+        "id": 6,
+        "nombre": "1",
+        "categoria": "Video",
+        "cantidad": 11,
+        "estado": "En Tránsito"
+    },
+    {
+        "id": 7,
+        "nombre": "4",
+        "categoria": "Video",
+        "cantidad": 1,
+        "estado": "En Bodega"
+    }
+]

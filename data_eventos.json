@@ -1,0 +1,30 @@
+[
+    {
+        "id": "event_1",
+        "nombre": "MasterCard Corporate Meeting",
+        "fecha": "2026-09-15",
+        "sede": "Ágora Bogotá - Salón Principal",
+        "cliente": "MasterCard Colombia"
+    },
+    {
+        "id": "event_2",
+        "nombre": "Concierto Filarmónica al Parque",
+        "fecha": "2026-11-20",
+        "sede": "Parque Simón Bolívar",
+        "cliente": "IDARTES"
+    },
+    {
+        "id": "event_4_26791",
+        "nombre": "prueba 2",
+        "fecha": "2026-12-06",
+        "sede": "centro",
+        "cliente": "itc"
+    },
+    {
+        "id": "event_4_41833",
+        "nombre": "prueba 3",
+        "fecha": "2026-12-01",
+        "sede": "casa",
+        "cliente": "proyecto x"
+    }
+]

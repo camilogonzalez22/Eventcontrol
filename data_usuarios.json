@@ -1,0 +1,29 @@
+[
+    {
+        "username": "admin",
+        "password": "123",
+        "nombre": "Administrador General",
+        "email": "admin@eventcontrol.com",
+        "telefono": "+57 300 111 2233",
+        "empresa": "Event Control Pro",
+        "rol": "Admin"
+    },
+    {
+        "username": "camilo",
+        "password": "123",
+        "nombre": "Camilo Alexander González",
+        "email": "camilo.gonzalez@etitc.edu.co",
+        "telefono": "+57 300 444 5566",
+        "empresa": "ETITC Systems",
+        "rol": "Ingeniero"
+    },
+    {
+        "username": "carlos",
+        "password": "123",
+        "nombre": "Carlos Rigging",
+        "email": "carlos.rigging@live.com",
+        "telefono": "+57 300 777 8899",
+        "empresa": "Staff Terreno",
+        "rol": "Técnico"
+    }
+]
